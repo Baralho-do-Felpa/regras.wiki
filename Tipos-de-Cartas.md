@@ -20,6 +20,12 @@ Tudo relacionado ao **Baralho do Felpa** pode ser encontrado aqui.
 >
 > <img src="https://imgur.com/rLhgVO4.jpg" width=30%>  <img src="https://imgur.com/fz2Ui8q.jpg" width=30%>
 
+> **⬜	Equipamentos**:  
+> **São cartas que podem ser anexadas a tropas. Somente um equipamento é permitido por tropa. _Possuem borda lateral de cor preta_.**
+>
+> <img src="https://imgur.com/crPNsSx.jpg" width=30%>  <img src="https://imgur.com/6cnKfF3.jpg" width=30%>
+
+
 > **:purple_square: Cartas de tipo usável**:  
 > **São cartas que podem ser jogadas em qualquer momento da partida, mesmo que não seja o turno do jogador que está usando-a. _Possuem borda lateral de cor roxa_.**  
 >   
